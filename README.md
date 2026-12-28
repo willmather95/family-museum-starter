@@ -20,7 +20,32 @@ The page is one file. It works with no internet connection. It fits a phone and 
 
 It does not hold photos yet.
 
-## Try it
+## The easy way: let your AI set it up
+
+**If your AI can run commands on your computer** (Claude Code, Codex, Gemini CLI, Cursor and others), open it in a new empty folder and paste this. Use the version that runs on your computer, not the one in a web browser.
+
+```
+Help me build a private family museum with this kit:
+https://github.com/willmather95/family-museum-starter
+
+Download it here. Then read AGENTS.md in it and follow it step by step.
+I am not technical, so do the technical parts for me.
+Do not open my tree file. Do not publish or upload anything.
+```
+
+**If your AI is a chat page** (ChatGPT, Claude, Gemini and others), it can walk you through the steps below. Paste this:
+
+```
+Walk me through this kit, one step at a time. I am not technical.
+Read this first and follow the part named "If you can only chat":
+https://raw.githubusercontent.com/willmather95/family-museum-starter/main/AGENTS.md
+```
+
+If it says it can't open links, open that link yourself, copy the page and paste it in.
+
+**Do not upload your tree file or your museum to a chat.** They hold details of living people. The kit builds your museum on your own computer, so the AI never needs them.
+
+## Do it yourself
 
 This kit is free. You need Python 3.9 or newer, which is free too. These steps are for a Mac. It has not been tested on Windows, where you may need to type `py` in place of `python3`.
 
@@ -52,7 +77,7 @@ If a window offers to install the command line developer tools, click Install, w
 
 Menus change. If yours looks different, search the program's help for "export GEDCOM".
 
-**2. Put the file in a folder named `private`.** Make the folder inside this project. Git ignores that folder, so your tree stays out of any copy you publish.
+**2. Put the file in a folder named `private`.** In Terminal, type `mkdir -p private` and press Enter. Then type `open private` and press Enter. Drag your tree file into the window that opens. If you closed Terminal, do step 2 of "Do it yourself" again first. Git, the tool that publishes code, skips this folder.
 
 **3. Build your museum.** Use your own file name. Put the person you want in the middle after `--center`.
 
@@ -64,7 +89,7 @@ Keep the quotes. A file name with a space in it needs them.
 
 Pick a young person for the center, one with both parents in the tree. Then both halves of the page fill up.
 
-If two people share that name, the build tells you their ids. Use the id instead, like `--center I12`.
+If two people share that name, the build shows an id and years for each. A living person shows as "kept private". Use the id instead, like `--center I12`.
 
 **4. Read what the build prints.** It says how many people it kept private and lists any text you should check. It also names private people who look like they may have died, so you can mark their death in your tree and build again. That list is on your screen only, but it has names in it. Think before you paste it anywhere.
 
@@ -182,7 +207,7 @@ To change the museum, build it again and repeat the deploy command.
 
 ## Share it
 
-- **By file.** Send `dist/index.html` to a relative. Anyone who has the file can read all of it and pass it on.
+- **By file.** Send `dist/index.html` to a relative. Anyone who has the file can read all of it and pass it on. Ask them to open it on a computer. A phone may show only a line about JavaScript. For phones, put it online.
 - **On the TV.** Open the page in a browser on a computer joined to the TV.
 - **Online.** Add the relative's email to your policy, then send the web address. To remove someone, take their address off and end their session in the Cloudflare dashboard.
 
@@ -194,7 +219,7 @@ The build keeps a person private unless your tree gives good evidence that they 
 
 **Evidence of a death** is a death, burial or cremation marked yes, or with a date that is clearly past and clearly not before the birth. An empty death line, a place on its own, a note or a word such as "Living" is not enough. If the words on a death record say someone may be living, as in "reserved plot, living as of 2024", a date is not enough either. Mark the death yes to settle it. "About 1990" is taken as ten years either way. A baby who was born and died in 1950 stays private until you mark the death yes.
 
-**Evidence of age** is a birth or baptism date that must be more than 110 years ago. "After 1880" does not count, because it could mean 1980. With no birth date, one thing helps: a child by birth who was born more than 110 years ago. Old parents or an old house do not count, and neither does the child if a close relative has a recent date or one the build cannot read.
+**Evidence of age** is a birth or baptism date that must be more than 110 years ago. "After 1880" does not count, because it could mean 1980. If there is no birth date, the build looks for a child by birth who was born more than 110 years ago. That does not count if a close relative has a recent date, or a date the build can't read. Old parents or an old house do not count either.
 
 For a private person the page file holds a name and links to parents and partners. It holds no dates, places, notes, sources or stories. It does not hold the kind of link, so an adoptive father shows as a father and a husband or a divorced husband shows as "partner or former partner". Step and foster parents are left out.
 
@@ -216,9 +241,7 @@ Before you publish a copy of this project, look for your own family's files in i
 
 ## Work on it with an AI coding agent
 
-An AI agent can do the setup with you. Open this folder in the agent and start with:
-
-> Read README.md. Run ./test.sh. Then help me build a museum from my own tree. My tree is private. Do not open the tree file. If you need to read a page, build one with --names-out-living. Do not publish, upload or commit anything without asking me.
+[AGENTS.md](AGENTS.md) tells an agent how to work here. Many agents read it when you open this folder. If yours does not, tell it to.
 
 [docs/PROMPTS.md](docs/PROMPTS.md) has more prompts to copy.
 
@@ -226,8 +249,8 @@ Know this before you start: an agent may send what it reads to the company that 
 
 - **Your tree file** holds living people's details. Tell the agent to leave it closed. The build command can read the file without the agent reading it.
 - **The built page** still holds living people's names, parents and partners. An AI service that reads the page sees those.
-- **If someone minds,** add `--names-out-living` and let the agent work from that copy. It has no notes, sources or stories in it. It still has the links between people, and the names, dates and places of those who have died. Read it before you share it. A place such as "Kim's farm" would still show, and so would a name on a person who has died, even if someone alive has the same one.
-- **What the build prints** can have names in it too. With `--names-out-living` it uses the numbers.
+- **Use the copy without names.** Build with `--names-out-living` and let the agent read only that copy. It has no notes, sources or stories in it. It still has the links between people, and the names, dates and places of those who have died. Read it before you share it. A place such as "Kim's farm" would still show, and so would a name on a person who has died, even if someone alive has the same one.
+- **What the build prints** can have names in it too. With `--names-out-living` it prints "Private 1" in place of the name.
 
 The code is small:
 

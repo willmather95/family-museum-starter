@@ -310,7 +310,7 @@ class Warnings(Case):
         lines = ["0 @AB-1@ INDI", "1 NAME Al /Lee/", *DEAD, "0 @AB-2@ INDI", "1 NAME Al /Lee/", *DEAD]
         story = {"title": "T", "text": "x", "known_from": "record"}
         code, _, err = self.run_build(lines, stories=[{"person": "Al Lee", **story}])
-        self.assertIn("Use an id instead: AB-1, AB-2.", err)
+        self.assertIn("Use an id instead: AB-1 (born 1850), AB-2 (born 1850).", err)
         self.page(lines, stories=[{"person": "AB-2", **story}])
         self.assertIn("stories", self.people["x2"])
 

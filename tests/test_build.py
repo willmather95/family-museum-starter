@@ -4,6 +4,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -54,6 +55,7 @@ class Case(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn(words, err)
         self.assertFalse(os.path.exists(out), "a failed build must not write a page")
+        return err
 
 
 class Reading(Case):
@@ -175,7 +177,31 @@ class Errors(Case):
         self.fails("Unzip it first", b"PK\x03\x04stuff")
         self.fails("no people in it", ged("0 @F1@ FAM"))
         self.fails("no one in this tree has the id or full name Cy Fennimore. Did you mean", one, "--center", "Cy Fennimore")
-        self.fails("2 people have that name. Use an id instead: I2, I3", one, "--center", "bo fennimore")
+        self.fails("2 people have that name. Use an id instead: I2 (kept private), I3 (kept private)", one, "--center", "bo fennimore")
+
+    def test_same_name_shows_dates_but_never_private_ones(self):
+        two = ged("0 @I1@ INDI", "1 NAME Bo /Fennimore/", "1 BIRT", "2 DATE 1998",
+                  "0 @I2@ INDI", "1 NAME Bo /Fennimore/", "1 BIRT", "2 DATE 1895", "1 DEAT Y", "2 DATE 1961")
+        for extra in ((), ("--names-out-living",)):
+            out = self.fails("I1 (kept private), I2 (born 1895, died 1961)", two, "--center", "Bo Fennimore", *extra)
+            self.assertNotIn("1998", out)
+
+    def test_same_name_never_prints_typed_words(self):
+        two = ged("0 @I1@ INDI", "1 NAME Bo /Fennimore/", "1 BIRT", "2 DATE 1998",
+                  "0 @I2@ INDI", "1 NAME Bo /Fennimore/", "1 BIRT", "2 DATE 1895", "3 PHRASE before Kim Fenn of Oak St",
+                  "1 DEAT Y", "2 DATE (after Amy Lee was born, 4 June 1999)")
+        for extra in ((), ("--names-out-living",), ("--show-living",)):
+            out = self.fails("2 people have that name", two, "--center", "Bo Fennimore", *extra)
+            for word in ("Kim", "Oak", "Amy", "1999"):
+                self.assertNotIn(word, out)
+
+    def test_report_survives_an_old_alphabet(self):
+        path = self.write(ged("0 @I1@ INDI", "1 NAME \u0141ukasz /Fennimore/", "1 BIRT", "2 DATE 1935", "1 DEAT"))
+        out = os.path.join(self.folder, "out", "index.html")
+        done = subprocess.run([sys.executable, "-B", os.path.join(ROOT, "build.py"), "--gedcom", path, "--center", "I1", "--out", out],
+                              capture_output=True, env=dict(os.environ, PYTHONIOENCODING="cp1252"))
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertTrue(os.path.exists(out))
 
     def test_parent_loop(self):
         self.fails("The tree has a loop", ged(

@@ -44,6 +44,16 @@ def hide_names(people):
             person["name"] = "Private %d" % number
 
 
+def tell_apart(person):
+    """What sets one person apart from another with the same name. A private person's dates stay out."""
+    if person.get("private"):
+        return "kept private"
+    # The year alone. The rest of a date can hold typed words, and those can name someone who is alive.
+    dates = ["%s %d" % (e["label"].lower(), e["date"]["y"]) for e in person.get("events", ())
+             if e["tag"] in ("BIRT", "DEAT") and e.get("date") and "_words" not in e["date"] and e["date"].get("y")]
+    return ", ".join(dates) or "no dates"
+
+
 def find_person(people, wanted, what, names=True):
     """Find one person by id (I12 or @I12@) or by full name."""
     bare = str(wanted).strip().strip("@")
@@ -57,7 +67,8 @@ def find_person(people, wanted, what, names=True):
         return matches[0]["id"]
     if matches:
         raise TreeError("%s: %d people have that name. Use an id instead: %s."
-                        % (what, len(matches), ", ".join(m["xref"].strip("@") if names else m["id"] for m in matches)))
+                        % (what, len(matches), ", ".join(
+                            "%s (%s)" % (m["xref"].strip("@") if names else m["id"], tell_apart(m)) for m in matches)))
     if not names:
         raise TreeError("%s: no one in this tree has that id or full name." % what)
     near = [p for p in people.values() if fold(bare) and fold(bare).split()[-1] in fold(p["name"]).split()]
@@ -288,6 +299,10 @@ def remove_old_page(out):
 
 
 def main(argv=None):
+    # A report sent to a file on Windows can use an old alphabet that stops at names like Łukasz.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="backslashreplace")
     argv = sys.argv[1:] if argv is None else argv
     out, done = out_path(argv), False
     try:
