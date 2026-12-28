@@ -1,0 +1,32 @@
+{
+  "stories": [
+    {
+      "person": "I21",
+      "title": "Line 12",
+      "text": "On 27 April 1909 the Halcyon tied up at Port Ellery. A clerk wrote four Linds on sheet 3: Nils, Maja, Axel and Signe.\n\nSigne is on line 12. She was six. The clerk put her last home as Nordhamra.\n\nEighteen years later she married Emeka Okonedo, a baker, in the same town.",
+      "known_from": "record",
+      "sources": ["Passenger list of the steamship Halcyon, April 1909, sheet 3", "Penny Coast register of marriages, 1927, entry 29"]
+    },
+    {
+      "person": "I21",
+      "title": "The orange",
+      "text": "Signe told her daughter Ama that a sailor gave her an orange on the last day at sea. She had never seen one. She kept the peel in her coat pocket until summer.",
+      "known_from": "family memory",
+      "sources": ["Told by Ama Okonedo-Lind, 1998"]
+    },
+    {
+      "person": "I7",
+      "title": "Names inside the clocks",
+      "text": "Barnaby fixed clocks in Quillmere. When he closed one up he wrote his name and the date inside the case.\n\nTwo of those clocks still run.",
+      "known_from": "family memory",
+      "sources": ["Told by Perpetua Applewhite, 2004"]
+    },
+    {
+      "person": "I25",
+      "title": "Who was his father?",
+      "text": "One shared tree says Ezekiel was the son of Josiah Applewhite. It gives no record.\n\nThe 1910 census puts Ezekiel in Quillmere with his wife and sons. It does not name his parents. Until a record does, Josiah stays a theory.",
+      "known_from": "theory",
+      "sources": ["Shared online family tree", "Census of the Penny Coast, 1910, sheet 6, line 11"]
+    }
+  ]
+}

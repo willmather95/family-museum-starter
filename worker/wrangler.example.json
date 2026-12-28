@@ -1,0 +1,21 @@
+{
+  "name": "<your-worker-name>",
+  "main": "./index.mjs",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "routes": [{ "pattern": "<your-museum-hostname>", "custom_domain": true }],
+  "assets": {
+    "directory": "../dist",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "vars": {
+    "MUSEUM_HOST": "<your-museum-hostname>",
+    "ACCESS_ISSUER": "https://<your-team-name>.cloudflareaccess.com",
+    "ACCESS_AUD": "<your-access-audience-tag>"
+  }
+}

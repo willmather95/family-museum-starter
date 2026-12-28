@@ -1,0 +1,799 @@
+0 HEAD
+1 SOUR FAMILY-MUSEUM-STARTER
+2 NAME Invented sample family
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SUBM @U1@
+1 NOTE Every person, place and record in this file is invented.
+0 @U1@ SUBM
+1 NAME Sample File
+0 @I1@ INDI
+1 NAME Juniper /Applewhite/
+1 SEX F
+1 BIRT
+2 DATE 4 MAY 1993
+2 PLAC Port Ellery
+2 SOUR @S11@
+3 PAGE 1993, entry 88
+1 OCCU Boat builder
+2 PLAC Port Ellery
+1 FAMC @F1@
+0 @I2@ INDI
+1 NAME Caspian /Applewhite/
+1 SEX M
+1 BIRT
+2 DATE 19 SEP 1996
+2 PLAC Port Ellery
+2 SOUR @S11@
+3 PAGE 1996, entry 203
+1 FAMC @F1@
+0 @I3@ INDI
+1 NAME Rowan /Applewhite/
+1 SEX M
+1 BIRT
+2 DATE 11 FEB 1962
+2 PLAC Quillmere
+2 SOUR @S1@
+3 PAGE 1962, page 9
+1 NOTE Keeps the family Bible.
+1 FAMC @F2@
+1 FAMS @F1@
+0 @I4@ INDI
+1 NAME Marisol /Okonedo-Lind/
+1 SEX F
+1 BIRT
+2 DATE 30 JUN 1964
+2 PLAC Port Ellery
+2 SOUR @S11@
+3 PAGE 1964, entry 141
+1 FAMC @F4@
+1 FAMS @F1@
+0 @I5@ INDI
+1 NAME Perpetua /Applewhite/
+1 SEX F
+1 BIRT
+2 DATE 2 MAR 1959
+2 PLAC Quillmere
+2 SOUR @S1@
+3 PAGE 1959, page 14
+1 DEAT
+2 DATE 27 DEC 2018
+2 PLAC Quillmere
+2 SOUR @S10@
+3 PAGE Row 4
+1 OCCU Lighthouse painter
+2 DATE FROM 1980 TO 2011
+1 FAMC @F2@
+0 @I6@ INDI
+1 NAME Lysander /Applewhite/
+1 SEX M
+1 BIRT
+2 DATE 8 AUG 1968
+2 PLAC Quillmere
+2 SOUR @S1@
+3 PAGE 1968, page 31
+1 DEAT
+2 DATE 16 JAN 2019
+2 PLAC Port Ellery
+2 SOUR @S6@
+3 PAGE 18 January 2019
+1 FAMC @F3@
+0 @I7@ INDI
+1 NAME Barnaby /Applewhite/
+1 SEX M
+1 BIRT
+2 DATE 23 OCT 1931
+2 PLAC Quillmere
+2 SOUR @S1@
+3 PAGE 1931, page 40
+1 DEAT
+2 DATE 5 APR 2009
+2 PLAC Quillmere
+2 SOUR @S10@
+3 PAGE Row 4
+1 OCCU Clock repairer
+1 NOTE He signed the inside of every clock he fixed. Two of them still run.
+1 FAMC @F5@
+1 FAMS @F2@
+1 FAMS @F3@
+0 @I8@ INDI
+1 NAME Clementine /Thistlewood/
+1 SEX F
+1 BIRT
+2 DATE 14 JUL 1934
+2 PLAC Tinderbox Hollow
+2 SOUR @S1@
+3 PAGE 1934, page 22
+1 DEAT
+2 DATE 9 NOV 1965
+2 PLAC Quillmere
+2 SOUR @S10@
+3 PAGE Row 4
+1 OCCU Schoolteacher
+1 FAMC @F6@
+1 FAMS @F2@
+0 @I9@ INDI
+1 NAME Odette /Farthingale/
+1 SEX F
+1 BIRT
+2 DATE 1 DEC 1938
+2 PLAC Lantern Bay
+2 SOUR @S1@
+3 PAGE 1938, page 47
+1 DEAT
+2 DATE 20 FEB 2015
+2 PLAC Quillmere
+2 SOUR @S10@
+3 PAGE Row 5
+1 FAMS @F3@
+0 @I10@ INDI
+1 NAME Anselm /Okonedo-Lind/
+1 SEX M
+1 BIRT
+2 DATE 27 DEC 1960
+2 PLAC Port Ellery
+2 SOUR @S11@
+3 PAGE 1960, entry 310
+1 DEAT
+2 DATE 3 OCT 2021
+2 PLAC Port Ellery
+2 SOUR @S6@
+3 PAGE 6 October 2021
+1 OCCU Ferry captain
+1 FAMC @F4@
+0 @I11@ INDI
+1 NAME Tunde /Okonedo-Lind/
+1 SEX M
+1 BIRT
+2 DATE 18 JAN 1929
+2 PLAC Port Ellery
+2 SOUR @S11@
+3 PAGE 1929, entry 12
+1 DEAT
+2 DATE 7 JUN 2001
+2 PLAC Port Ellery
+2 SOUR @S6@
+3 PAGE 9 June 2001
+1 OCCU Baker
+2 DATE FROM 1946 TO 1990
+1 FAMC @F7@
+1 FAMS @F4@
+0 @I12@ INDI
+1 NAME Rosalind /Penhallow/
+1 SEX F
+1 BIRT
+2 DATE 25 MAR 1935
+2 PLAC Gullsway
+2 SOUR @S11@
+3 PAGE 1935, entry 77
+1 DEAT
+2 DATE 12 SEP 2012
+2 PLAC Port Ellery
+2 SOUR @S6@
+3 PAGE 14 September 2012
+1 FAMC @F8@
+1 FAMS @F4@
+0 @I13@ INDI
+1 NAME Cordelia /Applewhite/
+1 SEX F
+1 BIRT
+2 DATE 6 JUN 1928
+2 PLAC Quillmere
+2 SOUR @S1@
+3 PAGE 1928, page 18
+1 DEAT
+2 DATE 30 OCT 1999
+2 PLAC Quillmere
+2 SOUR @S10@
+3 PAGE Row 3
+1 NAME Birdie /Applewhite/
+2 TYPE aka
+1 FAMC @F5@
+0 @I14@ INDI
+1 NAME Ama /Okonedo-Lind/
+1 SEX F
+1 BIRT
+2 DATE 9 MAY 1932
+2 PLAC Port Ellery
+2 SOUR @S11@
+3 PAGE 1932, entry 119
+1 DEAT
+2 DATE 21 APR 2020
+2 PLAC Port Ellery
+2 SOUR @S6@
+3 PAGE 23 April 2020
+1 OCCU Radio engineer
+1 FAMC @F7@
+0 @I15@ INDI
+1 NAME Thaddeus /Applewhite/
+1 SEX M
+1 BIRT
+2 DATE 17 AUG 1899
+2 PLAC Quillmere
+2 SOUR @S2@
+3 PAGE Births, second leaf
+1 DEAT
+2 DATE 2 FEB 1971
+2 PLAC Quillmere
+2 SOUR @S10@
+3 PAGE Row 3
+1 OCCU Orchard keeper
+1 RESI
+2 DATE 1910
+2 PLAC Quillmere
+2 SOUR @S3@
+3 PAGE Sheet 6, line 14
+3 DATA
+4 TEXT Thaddeus, son, age 10, at school
+1 FAMC @F9@
+1 FAMS @F5@
+0 @I16@ INDI
+1 NAME Winnifred /Marchbanks/
+1 SEX F
+1 BIRT
+2 DATE 28 APR 1903
+2 PLAC Quillmere
+2 SOUR @S1@
+3 PAGE 1903, page 11
+1 DEAT
+2 DATE 15 MAY 1980
+2 PLAC Quillmere
+2 SOUR @S10@
+3 PAGE Row 3
+1 FAMC @F10@
+1 FAMS @F5@
+0 @I17@ INDI
+1 NAME Ambrose /Applewhite/
+1 SEX M
+1 BIRT
+2 DATE 3 MAR 1896
+2 PLAC Quillmere
+2 SOUR @S2@
+3 PAGE Births, second leaf
+1 DEAT
+2 DATE 8 OCT 1918
+2 SOUR @S2@
+3 PAGE Deaths, first leaf
+1 _MILT Signal corps
+2 DATE 1917
+1 FAMC @F9@
+0 @I18@ INDI
+1 NAME Horace /Thistlewood/
+1 SEX M
+1 BIRT
+2 DATE 22 NOV 1901
+2 PLAC Tinderbox Hollow
+2 SOUR @S1@
+3 PAGE 1901, page 44
+1 DEAT
+2 DATE 13 MAR 1958
+2 PLAC Tinderbox Hollow
+2 SOUR @S10@
+3 PAGE Row 1
+1 OCCU Bell founder
+1 FAMC @F11@
+1 FAMS @F6@
+0 @I19@ INDI
+1 NAME Dorothea /Pennywhistle/
+1 SEX F
+1 BIRT
+2 DATE ABT 1906
+2 SOUR @S3@
+3 PAGE Sheet 2, line 30
+1 DEAT
+2 DATE 19 JUL 1991
+2 PLAC Tinderbox Hollow
+2 SOUR @S10@
+3 PAGE Row 1
+1 NOTE Her parents are not known yet.
+1 FAMS @F6@
+0 @I20@ INDI
+1 NAME Emeka /Okonedo/
+1 SEX M
+1 BIRT
+2 DATE 7 SEP 1895
+2 PLAC Port Ellery
+2 SOUR @S11@
+3 PAGE 1895, entry 230
+1 DEAT
+2 DATE 24 NOV 1969
+2 PLAC Port Ellery
+2 SOUR @S6@
+3 PAGE 27 November 1969
+1 OCCU Baker
+1 FAMC @F12@
+1 FAMS @F7@
+0 @I21@ INDI
+1 NAME Signe /Lind/
+1 SEX F
+1 BIRT
+2 DATE 13 DEC 1902
+2 PLAC Nordhamra, Sweden
+2 SOUR @S5@
+3 PAGE Births 1902, number 31
+1 DEAT
+2 DATE 1 AUG 1988
+2 PLAC Port Ellery
+2 SOUR @S6@
+3 PAGE 4 August 1988
+1 IMMI
+2 DATE 27 APR 1909
+2 PLAC Port Ellery
+2 SOUR @S4@
+3 PAGE Sheet 3, line 12
+3 DATA
+4 TEXT Signe Lind, child, 6, last home Nordhamra
+1 FAMC @F13@
+1 FAMS @F7@
+0 @I22@ INDI
+1 NAME Axel /Lind/
+1 SEX M
+1 BIRT
+2 DATE 5 OCT 1899
+2 PLAC Nordhamra, Sweden
+2 SOUR @S5@
+3 PAGE Births 1899, number 24
+1 DEAT
+2 DATE 11 DEC 1966
+2 PLAC Port Ellery
+2 SOUR @S6@
+3 PAGE 13 December 1966
+1 IMMI
+2 DATE 27 APR 1909
+2 PLAC Port Ellery
+2 SOUR @S4@
+3 PAGE Sheet 3, line 11
+1 FAMC @F13@
+0 @I23@ INDI
+1 NAME Jago /Penhallow/
+1 SEX M
+1 BIRT
+2 DATE 29 JAN 1904
+2 PLAC Gullsway
+2 SOUR @S11@
+3 PAGE 1904, entry 19
+1 DEAT
+2 DATE 6 AUG 1977
+2 PLAC Gullsway
+2 SOUR @S6@
+3 PAGE 9 August 1977
+1 OCCU Harbor pilot
+1 FAMC @F14@
+1 FAMS @F8@
+0 @I24@ INDI
+1 NAME Elowen /Trewhistle/
+1 SEX F
+1 BIRT
+2 DATE BET 1908 AND 1910
+2 PLAC Gullsway
+2 SOUR @S3@
+3 PAGE Sheet 9, line 3
+1 DEAT
+2 DATE 17 NOV 1994
+2 PLAC Port Ellery
+2 SOUR @S6@
+3 PAGE 19 November 1994
+1 FAMS @F8@
+0 @I25@ INDI
+1 NAME Ezekiel /Applewhite/
+1 SEX M
+1 BIRT
+2 DATE 10 JAN 1868
+2 SOUR @S8@
+1 DEAT
+2 DATE 4 JUL 1940
+2 PLAC Quillmere
+2 SOUR @S10@
+3 PAGE Row 2
+1 OCCU Orchard keeper
+1 RESI
+2 DATE 1910
+2 PLAC Quillmere
+2 SOUR @S3@
+3 PAGE Sheet 6, line 11
+1 FAMC @F15@
+1 FAMS @F9@
+0 @I26@ INDI
+1 NAME Philomena /Crabtree/
+1 SEX F
+1 BIRT
+2 DATE 21 MAY 1872
+2 PLAC Quillmere
+2 SOUR @S2@
+3 PAGE Births, first leaf
+1 DEAT
+2 DATE 26 JAN 1951
+2 PLAC Quillmere
+2 SOUR @S10@
+3 PAGE Row 2
+1 FAMS @F9@
+0 @I27@ INDI
+1 NAME Lucius /Marchbanks/
+1 SEX M
+1 BIRT
+2 DATE 1875
+2 SOUR @S3@
+3 PAGE Sheet 7, line 2
+1 DEAT
+2 DATE 9 SEP 1932
+2 PLAC Quillmere
+2 SOUR @S10@
+3 PAGE Row 2
+1 OCCU Printer
+1 FAMS @F10@
+0 @I28@ INDI
+1 NAME Henrietta /Dovecote/
+1 SEX F
+1 BIRT
+2 DATE ABT 1879
+2 SOUR @S3@
+3 PAGE Sheet 7, line 3
+1 DEAT
+2 DATE 12 APR 1960
+2 PLAC Quillmere
+2 SOUR @S10@
+3 PAGE Row 2
+1 FAMS @F10@
+0 @I29@ INDI
+1 NAME Silas /Thistlewood/
+1 SEX M
+1 BIRT
+2 DATE ABT 1870
+2 PLAC Tinderbox Hollow
+2 SOUR @S3@
+3 PAGE Sheet 1, line 40
+1 DEAT
+2 DATE 1935
+2 PLAC Tinderbox Hollow
+2 SOUR @S10@
+3 PAGE Row 1
+1 OCCU Bell founder
+1 FAMS @F11@
+0 @I30@ INDI
+1 NAME Augusta /Quillfeather/
+1 SEX F
+1 BIRT
+2 DATE 1874
+2 SOUR @S3@
+3 PAGE Sheet 1, line 41
+1 DEAT
+2 DATE BEF 1947
+2 PLAC Tinderbox Hollow
+2 SOUR @S10@
+3 PAGE Row 1
+1 FAMS @F11@
+0 @I31@ INDI
+1 NAME Nils /Lind/
+1 SEX M
+1 BIRT
+2 DATE 16 FEB 1871
+2 PLAC Nordhamra, Sweden
+2 SOUR @S5@
+3 PAGE Births 1871, number 6
+1 DEAT
+2 DATE 8 MAR 1949
+2 PLAC Port Ellery
+2 SOUR @S6@
+3 PAGE 10 March 1949
+1 OCCU Rope maker
+1 EMIG
+2 DATE 2 APR 1909
+2 PLAC Nordhamra, Sweden
+2 SOUR @S5@
+3 PAGE Moving list 1909
+1 IMMI
+2 DATE 27 APR 1909
+2 PLAC Port Ellery
+2 SOUR @S4@
+3 PAGE Sheet 3, line 9
+1 FAMC @F16@
+1 FAMS @F13@
+0 @I32@ INDI
+1 NAME Maja /Björkdal/
+1 SEX F
+1 BIRT
+2 DATE 24 JUN 1875
+2 PLAC Nordhamra, Sweden
+2 SOUR @S5@
+3 PAGE Births 1875, number 17
+1 DEAT
+2 DATE 30 NOV 1943
+2 PLAC Port Ellery
+2 SOUR @S6@
+3 PAGE 2 December 1943
+1 IMMI
+2 DATE 27 APR 1909
+2 PLAC Port Ellery
+2 SOUR @S4@
+3 PAGE Sheet 3, line 10
+1 FAMS @F13@
+0 @I33@ INDI
+1 NAME Chidi /Okonedo/
+1 SEX M
+1 BIRT
+2 DATE 1860
+2 SOUR @S3@
+3 PAGE Sheet 12, line 5
+1 DEAT
+2 DATE 14 OCT 1931
+2 PLAC Port Ellery
+2 SOUR @S6@
+3 PAGE 16 October 1931
+1 OCCU Sail maker
+1 FAMS @F12@
+0 @I34@ INDI
+1 NAME Adaeze /Oluwick/
+1 SEX F
+1 BIRT
+2 DATE ABT 1866
+2 SOUR @S3@
+3 PAGE Sheet 12, line 6
+1 DEAT
+2 DATE 2 MAY 1940
+2 PLAC Port Ellery
+2 SOUR @S6@
+3 PAGE 4 May 1940
+1 FAMS @F12@
+0 @I35@ INDI
+1 NAME Petroc /Penhallow/
+1 SEX M
+1 BIRT
+2 DATE 31 AUG 1873
+2 PLAC Gullsway
+2 SOUR @S11@
+3 PAGE 1873, entry 90
+1 DEAT
+2 DATE 18 DEC 1946
+2 PLAC Gullsway
+2 SOUR @S6@
+3 PAGE 20 December 1946
+1 OCCU Harbor pilot
+1 FAMS @F14@
+0 @I36@ INDI
+1 NAME Morwenna /Saltmarsh/
+1 SEX F
+1 BIRT
+2 DATE 1878
+2 PLAC Gullsway
+2 SOUR @S3@
+3 PAGE Sheet 9, line 1
+1 DEAT
+2 DATE 7 FEB 1955
+2 PLAC Gullsway
+2 SOUR @S6@
+3 PAGE 9 February 1955
+1 FAMS @F14@
+0 @I37@ INDI
+1 NAME Josiah /Applewhite/
+1 SEX M
+1 BIRT
+2 DATE ABT 1838
+2 SOUR @S8@
+1 DEAT
+2 DATE 1909
+2 SOUR @S8@
+1 NOTE One shared tree names Josiah as Ezekiel's father. No record has been 
+2 CONC found that says so.
+2 CONT 
+2 CONT Next step: look for a will in Quillmere before 1912.
+1 FAMS @F15@
+0 @I38@ INDI
+1 NAME Hollis /Thistlewood/
+1 SEX M
+1 BIRT
+2 DATE 30 SEP 1931
+2 PLAC Tinderbox Hollow
+2 SOUR @S1@
+3 PAGE 1931, page 35
+1 DEAT
+2 DATE 22 AUG 2007
+2 PLAC Tinderbox Hollow
+2 SOUR @S10@
+3 PAGE Row 2
+1 FAMC @F6@
+0 @I39@ INDI
+1 NAME Olof /Lind/
+1 SEX M
+1 BIRT
+2 DATE 1840
+2 PLAC Nordhamra, Sweden
+2 SOUR @S5@
+3 PAGE Household book 1870, page 4
+1 DEAT
+2 DATE 12 NOV 1902
+2 PLAC Nordhamra, Sweden
+2 SOUR @S5@
+3 PAGE Deaths 1902, number 40
+1 OCCU Fisherman
+1 FAMS @F16@
+0 @I40@ INDI
+1 NAME Kerstin /Ek/
+1 SEX F
+1 BIRT
+2 DATE 3 APR 1845
+2 PLAC Nordhamra, Sweden
+2 SOUR @S5@
+3 PAGE Births 1845, number 9
+1 DEAT
+2 DATE 1911
+2 PLAC Nordhamra, Sweden
+2 SOUR @S5@
+3 PAGE Deaths 1911, number 5
+1 FAMS @F16@
+0 @F1@ FAM
+1 HUSB @I3@
+1 WIFE @I4@
+1 CHIL @I1@
+1 CHIL @I2@
+1 MARR
+2 DATE 12 SEP 1990
+2 PLAC Port Ellery
+2 SOUR @S9@
+3 PAGE 1990, entry 61
+0 @F2@ FAM
+1 HUSB @I7@
+1 WIFE @I8@
+1 CHIL @I5@
+1 CHIL @I3@
+1 MARR
+2 DATE 7 JUN 1957
+2 PLAC Quillmere
+2 SOUR @S9@
+3 PAGE 1957, entry 20
+0 @F3@ FAM
+1 HUSB @I7@
+1 WIFE @I9@
+1 CHIL @I6@
+1 MARR
+2 DATE 15 APR 1967
+2 PLAC Quillmere
+2 SOUR @S9@
+3 PAGE 1967, entry 8
+0 @F4@ FAM
+1 HUSB @I11@
+1 WIFE @I12@
+1 CHIL @I10@
+1 CHIL @I4@
+1 MARR
+2 DATE 27 DEC 1958
+2 PLAC Port Ellery
+2 SOUR @S9@
+3 PAGE 1958, entry 97
+0 @F5@ FAM
+1 HUSB @I15@
+1 WIFE @I16@
+1 CHIL @I13@
+1 CHIL @I7@
+1 MARR
+2 DATE 9 OCT 1926
+2 PLAC Quillmere
+2 SOUR @S9@
+3 PAGE 1926, entry 33
+0 @F6@ FAM
+1 HUSB @I18@
+1 WIFE @I19@
+1 CHIL @I38@
+1 CHIL @I8@
+1 MARR
+2 DATE 1930
+2 PLAC Tinderbox Hollow
+2 SOUR @S9@
+3 PAGE 1930, entry 4
+0 @F7@ FAM
+1 HUSB @I20@
+1 WIFE @I21@
+1 CHIL @I11@
+1 CHIL @I14@
+1 MARR
+2 DATE 20 MAY 1927
+2 PLAC Port Ellery
+2 SOUR @S9@
+3 PAGE 1927, entry 29
+0 @F8@ FAM
+1 HUSB @I23@
+1 WIFE @I24@
+1 CHIL @I12@
+1 MARR
+2 DATE 2 AUG 1932
+2 PLAC Gullsway
+2 SOUR @S9@
+3 PAGE 1932, entry 50
+0 @F9@ FAM
+1 HUSB @I25@
+1 WIFE @I26@
+1 CHIL @I17@
+1 CHIL @I15@
+1 MARR
+2 DATE 11 NOV 1894
+2 PLAC Quillmere
+2 SOUR @S9@
+3 PAGE 1894, entry 17
+0 @F10@ FAM
+1 HUSB @I27@
+1 WIFE @I28@
+1 CHIL @I16@
+1 MARR
+2 DATE 1901
+2 PLAC Quillmere
+2 SOUR @S9@
+3 PAGE 1901, entry 6
+0 @F11@ FAM
+1 HUSB @I29@
+1 WIFE @I30@
+1 CHIL @I18@
+1 MARR
+2 DATE 1899
+2 PLAC Tinderbox Hollow
+2 SOUR @S9@
+3 PAGE 1899, entry 2
+0 @F12@ FAM
+1 HUSB @I33@
+1 WIFE @I34@
+1 CHIL @I20@
+1 MARR
+2 DATE 1889
+2 PLAC Port Ellery
+2 SOUR @S9@
+3 PAGE 1889, entry 74
+0 @F13@ FAM
+1 HUSB @I31@
+1 WIFE @I32@
+1 CHIL @I22@
+1 CHIL @I21@
+1 MARR
+2 DATE 26 DEC 1897
+2 PLAC Nordhamra, Sweden
+2 SOUR @S5@
+0 @F14@ FAM
+1 HUSB @I35@
+1 WIFE @I36@
+1 CHIL @I23@
+1 MARR
+2 DATE 4 JUN 1902
+2 PLAC Gullsway
+2 SOUR @S9@
+3 PAGE 1902, entry 41
+0 @F15@ FAM
+1 HUSB @I37@
+1 CHIL @I25@
+0 @F16@ FAM
+1 HUSB @I39@
+1 WIFE @I40@
+1 CHIL @I31@
+1 MARR
+2 DATE 1868
+2 PLAC Nordhamra, Sweden
+2 SOUR @S5@
+0 @S1@ SOUR
+1 TITL Quillmere register of births
+1 AUTH Quillmere Town Hall
+0 @S2@ SOUR
+1 TITL The Applewhite family Bible
+1 AUTH Written by Philomena Crabtree and later owners
+0 @S3@ SOUR
+1 TITL Census of the Penny Coast, 1910
+1 AUTH Penny Coast Archive
+0 @S4@ SOUR
+1 TITL Passenger list of the steamship Halcyon, April 1909
+1 AUTH Port Ellery Harbor Office
+0 @S5@ SOUR
+1 TITL Nordhamra parish books
+1 AUTH Nordhamra Church
+0 @S6@ SOUR
+1 TITL The Port Ellery Courier
+1 AUTH Port Ellery Library
+0 @S8@ SOUR
+1 TITL Shared online family tree
+1 AUTH Owner not known
+0 @S9@ SOUR
+1 TITL Penny Coast register of marriages
+1 AUTH Penny Coast Archive
+0 @S10@ SOUR
+1 TITL Gravestones of Quillmere and Tinderbox Hollow
+1 AUTH Photographed in 2019
+0 @S11@ SOUR
+1 TITL Port Ellery register of births
+1 AUTH Port Ellery Town Hall
+0 TRLR

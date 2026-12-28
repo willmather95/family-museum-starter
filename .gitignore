@@ -1,0 +1,32 @@
+# Family trees are private. Only the invented sample belongs in git.
+*.[gG][eE][dD]
+*.[gG][eE][dD][cC][oO][mM]
+*.[gG][eE][dD][zZ]
+*.[gG][dD][zZ]
+*.[zZ][iI][pP]
+!sample/family.ged
+private/
+stories.json
+!sample/stories.json
+
+# Built pages, wherever they were written
+dist/
+*.[hH][tT][mM]
+*.[hH][tT][mM][lL]
+!page/index.html
+
+# Settings and secrets
+.env*
+.dev.vars
+.dev.vars.*
+worker/wrangler.json
+worker/wrangler.jsonc
+worker/wrangler.toml
+.wrangler/
+
+# Leftovers
+node_modules/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
